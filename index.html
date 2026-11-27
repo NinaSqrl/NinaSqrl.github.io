@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nina Coradini · Portfolio</title>
+  <meta name="description" content="Marianela Coradini - Information Systems student · Data Analyst jr.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf6f1;
+      --card: #ffffff;
+      --ink: #2b2420;
+      --muted: #6b5f57;
+      --line: #e8dfd6;
+      --accent: #9c4f3c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 56px 20px; }
+    header h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; }
+    .tagline { color: var(--accent); font-weight: 600; margin: 0 0 20px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+    .links a {
+      text-decoration: none;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      background: var(--card);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    section { margin-top: 48px; }
+    h2 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 20px; }
+    .card p { margin: 0 0 10px; color: var(--muted); }
+    .status {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: #f6e6e0;
+      padding: 2px 10px;
+      border-radius: 999px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-size: 14px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      padding: 3px 10px;
+      border-radius: 8px;
+    }
+    .card a { color: var(--accent); font-weight: 600; }
+    footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header>
+      <h1>Marianela Coradini</h1>
+      <p class="tagline">Information Systems and Data Analyst student · Pastry chef</p>
+      <p>
+        I'm an Information Systems student in Argentina, building my path toward data analysis.
+        I combine a background in customer support and professional cooking with skills in SQL and C#/.NET,
+        and I like turning real problems into simple, useful tools.
+      </p>
+      <div class="links">
+        <a href="https://github.com/NinaSqrl">GitHub</a>
+        <a href="https://www.linkedin.com/in/marianela-coradini-b17679230">LinkedIn</a>
+        <a href="mailto:marianela.coradini@gmail.com">Email</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="card">
+        <h3>Keki Manager <span class="status">In progress</span></h3>
+        <p>
+          A sales, recipes and costing manager for my home bakery. It calculates the cost of each recipe,
+          suggests prices based on margin, tracks sales and shows key business metrics.
+        </p>
+        <div class="tags">
+          <span class="tag">C#</span>
+          <span class="tag">ASP.NET Core</span>
+          <span class="tag">Blazor</span>
+          <span class="tag">SQL</span>
+          <span class="tag">Power BI</span>
+        </div>
+        <p style="margin-top:12px"><a href="https://github.com/NinaSqrl/keki-manager">View code</a></p>
+      </div>
+
+      <div class="card">
+        <h3>C# Course Exercises</h3>
+        <p>Exercises and challenges from my C# course.</p>
+        <div class="tags">
+          <span class="tag">C#</span>
+          <span class="tag">.NET</span>
+        </div>
+        <p style="margin-top:12px"><a href="https://github.com/NinaSqrl/CoderC-">View code</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="tags">
+        <span class="tag">SQL</span>
+        <span class="tag">SQL Server</span>
+        <span class="tag">C#</span>
+        <span class="tag">.NET</span>
+        <span class="tag">C++</span>
+        <span class="tag">Git & GitHub</span>
+        <span class="tag">English (fluent)</span>
+        <span class="tag">Customer support</span>
+      </div>
+    </section>
+
+    <footer>
+      Paraná, Argentina
+    </footer>
+
+  </div>
+</body>
+</html>
